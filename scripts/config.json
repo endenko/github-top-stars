@@ -1,0 +1,20 @@
+{
+  "name": "github-top-stars",
+  "description": "Top 100 GitHub starred repositories by topic — weekly/daily snapshots",
+  "siteTitle": "Star Radar — Top 100 Repo GitHub",
+  "siteSubtitle": "Top 100 kho lưu trữ được sao nhiều nhất trên GitHub, chia theo chủ đề · cập nhật mỗi tuần/mỗi ngày",
+  "topics": [
+    { "id": "all",       "label": "Tất cả",            "query": "stars:>=50000",                      "color": "#7c6cf0" },
+    { "id": "ai",        "label": "AI / Machine Learning", "query": "topic:machine-learning",           "color": "#22d3ee" },
+    { "id": "android",   "label": "Android",           "query": "topic:android",                      "color": "#34d399" },
+    { "id": "web",       "label": "Ứng dụng Web",       "query": "topic:web",                         "color": "#fbbf24" },
+    { "id": "mobile",    "label": "Ứng dụng Mobile",    "query": "topic:mobile-app",                  "color": "#fb7185" },
+    { "id": "games",     "label": "Trò Chơi",          "query": "topic:game",                        "color": "#a78bfa" },
+    { "id": "devtools",  "label": "Công cụ Dev",       "query": "topic:devtools",                    "color": "#94a3b8" },
+    { "id": "python",    "label": "Python",            "query": "topic:python",                      "color": "#fbbf24" },
+    { "id": "javascript","label": "JavaScript",        "query": "topic:javascript",                  "color": "#fde047" },
+    { "id": "rust",      "label": "Rust",              "query": "topic:rust",                        "color": "#fb923c" }
+  ],
+  "per_page": 100,
+  "min_stars_all": 50000
+}
