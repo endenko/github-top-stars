@@ -22,6 +22,9 @@ node scripts/fetch-stars.mjs --mode daily
 
 # nhúng dữ liệu vào trang web một lần nữa (chạy sau mỗi lần fetch)
 node scripts/embed.mjs
+
+# push lên GitHub (cần token dạng env var)
+GITHUB_TOKEN='github_pat_...' ./push.sh
 ```
 
 Mỗi lần chạy pipeline:
